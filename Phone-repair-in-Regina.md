@@ -1,0 +1,2 @@
+We really know our stuff and this experience shows in the quality and speed of our work. [phone repair in regina](https://canwestcellular.ca/) Many repairs can be done same day, while you wait. We know how inconvenient a broken device can be, so we work quickly to fix the issues and get you plugged back in.     [#canwestcellular ](https://canwestcellular.ca/)   [#phonerepair_regina](https://canwestcellular.ca/) 
+      ![Phone repair](https://canwestcellular.ca/wp-content/uploads/2016/11/iPad-air.jpg) 
